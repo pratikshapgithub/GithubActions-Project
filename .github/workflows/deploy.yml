@@ -1,0 +1,22 @@
+
+name: Hello World CI/CD Pipeline
+
+# Trigger pipeline on push
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  hello-world:
+    name: Hello World Job
+    runs-on: ubuntu-latest
+
+    steps:
+      # Step 1: Checkout repository
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      # Step 2: Print Hello World
+      - name: Print Hello World
+        run: echo "Hello World!"
